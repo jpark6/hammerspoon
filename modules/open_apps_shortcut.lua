@@ -11,6 +11,7 @@ end
 hs.hotkey.bind({'⌃', '⌘'}, 'C', openApp('Google Chrome'))
 hs.hotkey.bind({'⌃', '⌘'}, 'D', openApp('DBeaver'))
 hs.hotkey.bind({'⌃', '⌘'}, 'G', openApp('GitKraken'))
+hs.hotkey.bind({'⌃', '⌘'}, 'J', openApp('IntelliJ IDEA CE'))
 hs.hotkey.bind({'⌃', '⌘'}, 'K', openApp('KakaoTalk'))
 hs.hotkey.bind({'⌃', '⌘'}, 'M', openApp('Messages'))
 hs.hotkey.bind({'⌃', '⌘'}, 'N', openApp('Notion'))
@@ -24,6 +25,6 @@ hs.hotkey.bind({'⌃', '⌘'}, '[', openApp('Trello'))
 hs.hotkey.bind({'⌃', '⌘'}, ']', openApp('Millie'))
 hs.hotkey.bind({'⌃', '⌘'}, ';', openApp('Spark'))
 
-hs.hotkey.bind({'⌃', '⇧'}, 'F13', openApp('Activity Monitor'))
+hs.hotkey.bind({'⌃', '⇧'}, 'escape', openApp('Activity Monitor'))
 -- OpenApps End
 
