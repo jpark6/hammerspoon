@@ -62,4 +62,9 @@ hs.hotkey.bind({'⌥','⇧'}, 'O', resize_window( .5,  0, .5, .5))
 hs.hotkey.bind({'⌥','⇧'}, 'L', resize_window( .5,  0, .5,  1))
 hs.hotkey.bind({'⌥','⇧'}, '.', resize_window( .5, .5, .5, .5))
 hs.hotkey.bind({'⌥','⇧'}, ';', toggleFullScreen)
+
+-- 방향키로 윈도우 창 크기 조절
+hs.hotkey.bind({'⌥'}, 'left', resize_window(  0,  0, .5,  1))
+hs.hotkey.bind({'⌥'}, 'right', resize_window( .5,  0, .5,  1))
+
 -- 현재 윈도우 창 크기 조절 단축키 End
