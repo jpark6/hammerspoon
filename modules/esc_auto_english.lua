@@ -12,3 +12,4 @@ end
 
 hs.hotkey.bind({'⌃'}, 33, input_eng_and_esc)
 hs.hotkey.bind({}, 'F13', input_eng_and_esc)
+-- hs.hotkey.bind({}, 'ESCAPE', input_eng_and_esc)
