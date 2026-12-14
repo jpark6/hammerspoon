@@ -12,6 +12,16 @@ function moveWindowToMonitor(n)
 end
 
 --[[
+    윈도우 다음 모니터로 이동
+--]]
+function moveWindowToNextMonitor()
+    local window = hs.window.focusedWindow()
+    if window ~= nil then
+        window:moveToScreen(window:screen():next())
+    end
+end
+
+--[[
     윈도우 창 크기 조절
 --]]
 function resize_window(left, top, width, height)
@@ -45,6 +55,7 @@ hs.hotkey.bind({'⌥','⇧'}, '2',moveWindowToMonitor(2))
 hs.hotkey.bind({'⌥','⇧'}, '3',moveWindowToMonitor(3))
 hs.hotkey.bind({'⌥','⇧'}, '4',moveWindowToMonitor(4))
 hs.hotkey.bind({'⌥','⇧'}, '5',moveWindowToMonitor(5))
+hs.hotkey.bind({'⌥','⇧'}, 'N', moveWindowToNextMonitor)
 -- 현재 윈도우 모니터 이동End
 -- 현재 윈도우 창 크기 조절 단축키 Start
 hs.hotkey.bind({'⌥','⇧'}, '7', resize_window(  0,  0,2/3,  1))

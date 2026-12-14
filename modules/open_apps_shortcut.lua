@@ -1,9 +1,14 @@
 --[[
-  Application 열기
+  Application 열기 (이미 최상단에 있는 앱이면 숨김)
 --]]
 function openApp(appName)
     return function()
-        hs.application.launchOrFocus(appName)
+        local frontApp = hs.application.frontmostApplication()
+        if frontApp and frontApp:name() == appName then
+            frontApp:hide()
+        else
+            hs.application.launchOrFocus(appName)
+        end
     end
 end
 

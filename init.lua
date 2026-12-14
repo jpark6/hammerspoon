@@ -11,3 +11,5 @@ require('modules.open_apps_shortcut')
 -- 키보드 창 크기 조절 단축키
 require('modules.window_shortcut')
 
+-- 클립보드 히스토리
+require('modules.clipboard_history')
